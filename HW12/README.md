@@ -50,6 +50,9 @@ You can also try your own prompt in live mode.
 python main.py agent --live --prompt "Plan a 70-minute Python study session in 20-minute blocks."
 ```
 
+<img width="2382" height="842" alt="image" src="https://github.com/user-attachments/assets/219a5d66-e8bc-4d05-99fd-2e07072984e8" />
+
+
 ## How the agent works
 
 1. The program sends the user's goal and a tool definition to the Responses API. The definition tells the model the tool's name, purpose, and required arguments.
