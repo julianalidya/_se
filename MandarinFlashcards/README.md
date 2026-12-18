@@ -4,7 +4,7 @@
 **Student:** Juliana Lidya (林小蓮)  
 **Student ID:** 111210552  
 **Class:** 資工四
-[Website](https://julianalidya.github.io/_se/MandarinFlashcards/)
+<br> [Website](https://julianalidya.github.io/_se/MandarinFlashcards/)
 
 ## Introduction
 
