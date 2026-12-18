@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mandarin Flashcards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <div class="logo">字</div>
+      <div><h1>Mandarin Flashcards</h1><p>A little Mandarin every day.</p></div>
+    </header>
+    <section class="study">
+      <div class="study-top"><h2>Study vocabulary</h2><span id="counter"></span></div>
+      <div class="progress"><div id="progress-fill"></div></div>
+      <button id="flashcard" class="flashcard" aria-label="Flip flashcard">
+        <span id="side">TRADITIONAL CHINESE</span>
+        <strong id="word" lang="zh-Hant"></strong>
+        <span id="pinyin"></span>
+        <span id="meaning"></span>
+        <span id="hint">↻ Tap to reveal answer</span>
+      </button>
+      <div class="controls">
+        <button id="prev" class="secondary">← Previous</button>
+        <button id="random" class="secondary">Shuffle</button>
+        <button id="next" class="primary">Next →</button>
+      </div>
+    </section>
+    <section class="add">
+      <div class="section-header"><h2>Add a new word</h2><p>Make your own vocabulary collection.</p></div>
+      <form id="add-form">
+        <label>Chinese<input id="chinese-input" placeholder="e.g. 努力" required maxlength="30"></label>
+        <label>Pinyin<input id="pinyin-input" placeholder="e.g. nǔ lì" required maxlength="80"></label>
+        <label>English meaning<input id="meaning-input" placeholder="e.g. to work hard" required maxlength="120"></label>
+        <button class="primary" type="submit">＋ Add word</button>
+      </form>
+      <p id="message" role="status"></p>
+    </section>
+    <section class="collection">
+      <div class="study-top"><h2>My vocabulary</h2><span id="word-count"></span></div>
+      <div id="word-list"></div>
+    </section>
+    <footer>Mandarin Flashcards · Modern Software Engineering</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
